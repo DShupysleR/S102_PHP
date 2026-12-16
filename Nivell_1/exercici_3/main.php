@@ -93,10 +93,15 @@ switch($operator) {
         prod($firstNum, $secondNum);
         break;
     case "/":
-        div($firstNum, $secondNum);
-        break;
+        if ($secondNum == 0) {
+            echo "Cannot divide by 0 without magic powers.". PHP_EOL;
+            break;
+        } else {
+            div($firstNum, $secondNum);
+            break;
+        }
     default:
-        echo "Not a supported operator, try again.";
+        echo "Not a supported operator, try again.". PHP_EOL;
         break;
 }
 
