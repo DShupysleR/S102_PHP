@@ -50,7 +50,17 @@ echo $sub . PHP_EOL;
 echo $prod . PHP_EOL;
 echo $mod . PHP_EOL;
 
-/* CON FUNCIONES
+echo 2*$X . PHP_EOL;
+echo 2*$Y . PHP_EOL;
+echo 2*$N . PHP_EOL;
+echo 2*$M . PHP_EOL;
+
+echo $X+$Y+$N+$M . PHP_EOL;
+echo $X*$Y*$N*$M . PHP_EOL;
+
+/* B Calculadora */
+
+// Funciones auxiliares
 
 function sum($a, $b) {
     echo $a + $b . PHP_EOL;
@@ -64,16 +74,30 @@ function prod($a, $b) {
     echo $a * $b . PHP_EOL;
 }
 
-function mod($a, $b) {
-    echo fmod($a, $b) . PHP_EOL;
+function div($a, $b) {
+    echo ($a / $b) . PHP_EOL;
 }
 
-sum($X, $Y);
-sub($X, $Y);
-prod($X, $Y);
-mod($X, $Y);
-sum($X, $Y);
-sub($X, $Y);
-prod($X, $Y);
-mod($N, $M);
-*/
+$firstNum = readline("Enter the first number: ");
+$secondNum = readline("Enter the second number: ");
+$operator = readline("Enter the desired operator: + - * / ");
+
+switch($operator) {
+    case "+":
+        sum($firstNum, $secondNum);
+        break;
+    case "-":
+        sub($firstNum, $secondNum);
+        break;
+    case "*":
+        prod($firstNum, $secondNum);
+        break;
+    case "/":
+        div($firstNum, $secondNum);
+        break;
+    default:
+        echo "Not a supported operator, try again.";
+        break;
+}
+
+
