@@ -3,8 +3,12 @@
 */
 
 function counter($num = 10, $step = 0) {
-
+    if ($pas <= 0) {
+        echo "El pas ha de ser més gran que 0." . PHP_EOL;
+        return;
+    }
     for ($i = 0; $i <= $num; $i += $step) {
         echo $i . PHP_EOL;
     }
 }
+
