@@ -78,6 +78,8 @@ function div($a, $b) {
     echo ($a / $b) . PHP_EOL;
 }
 
+// Programa principal
+
 $firstNum = readline("Enter the first number: ");
 $secondNum = readline("Enter the second number: ");
 $operator = readline("Enter the desired operator: + - * / ");
