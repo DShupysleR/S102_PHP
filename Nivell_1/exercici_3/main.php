@@ -29,7 +29,7 @@ $M = 3.3;
 $sum = $X + $Y;
 $sub = $X - $Y;
 $prod = $X * $Y;
-$mod = $X % $Y;
+$mod = fmod($X, $Y);
 
 echo $X . PHP_EOL;
 echo $Y . PHP_EOL;
@@ -38,10 +38,10 @@ echo $sub . PHP_EOL;
 echo $prod . PHP_EOL;
 echo $mod . PHP_EOL;
 
-$sum = $N + $Y;
-$sub = $N - $Y;
-$prod = $N * $Y;
-$mod = $N % $Y;
+$sum = $N + $M;
+$sub = $N - $M;
+$prod = $N * $M;
+$mod = fmod($N, $M);
 
 echo $X . PHP_EOL;
 echo $Y . PHP_EOL;
@@ -49,3 +49,31 @@ echo $sum . PHP_EOL;
 echo $sub . PHP_EOL;
 echo $prod . PHP_EOL;
 echo $mod . PHP_EOL;
+
+/* CON FUNCIONES
+
+function sum($a, $b) {
+    echo $a + $b . PHP_EOL;
+}
+
+function sub($a, $b) {
+    echo $a - $b . PHP_EOL;
+}
+
+function prod($a, $b) {
+    echo $a * $b . PHP_EOL;
+}
+
+function mod($a, $b) {
+    echo fmod($a, $b) . PHP_EOL;
+}
+
+sum($X, $Y);
+sub($X, $Y);
+prod($X, $Y);
+mod($X, $Y);
+sum($X, $Y);
+sub($X, $Y);
+prod($X, $Y);
+mod($N, $M);
+*/
