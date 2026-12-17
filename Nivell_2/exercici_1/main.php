@@ -16,5 +16,5 @@ function totalCost($duration) {
 }
 
 $test = readline("Introdueix la duració de la trucada en minuts: ") . PHP_EOL;
-totalCost($test);
-echo "La trucada ha costat $totalCost";
+$result = totalCost($test);
+echo "La trucada ha costat $result cèntims d'euro" . PHP_EOL;
