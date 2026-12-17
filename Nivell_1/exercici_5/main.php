@@ -12,7 +12,7 @@ Condicions:
 function checkGrade() {
 
     $grade = readline("Introdueix el % de la teva nota: ");
-        if (is_int($grade)) {
+        if (is_numeric($grade)) {
 
             switch($grade) {
                 case $grade >= 60:
